@@ -1,0 +1,23 @@
+{
+  "name": "Le Carnet de Saint-Pierre",
+  "short_name": "Saint-Pierre",
+  "description": "The Gentleman's Interactive Living Book of Grandmaster Chess & Parisian French",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050608",
+  "theme_color": "#050608",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
